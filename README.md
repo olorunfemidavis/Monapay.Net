@@ -1,4 +1,7 @@
 # Monapay.Net
+
+> **This service has closed.** The MonaPay airtime wallet API this library was written for is no longer online, so the library no longer works. monapay.com now shows a different product. The code is kept here for reference only.
+
 ##### The MonaPay.Net API allows developers to integrate monapay wallet system into their .Net applications capable of displaying a webpage for user interactivity. 
 ##### This wallet can easily be funded via User airtime balance or with any credit or debit cards. International cards can also be used.
 
